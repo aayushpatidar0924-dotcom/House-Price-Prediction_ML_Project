@@ -12,6 +12,11 @@ model = joblib.load("models/house_price_model.pkl")
 
 st.title("🏠 House Price Prediction")
 
+
+st.markdown(
+    "<h5 style='color:gray;'>Developed by Aayush Patidar</h5>",
+    unsafe_allow_html=True
+)
 st.sidebar.header("House Details")
 
 bedrooms = st.sidebar.number_input(
